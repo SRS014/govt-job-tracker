@@ -1,0 +1,28 @@
+{
+  "search_keywords": ["Programmer", "ICT", "Computer", "System Analyst", "Network", "Software", "Maintenance Engineer", "Database", "IT"],
+
+  "it_title_pattern": "programmer|system analyst|\\bict\\b|\\bit\\b|computer|software|network|database|maintenance engineer|web|hardware",
+
+  "max_grade": 13,
+
+  "grade_rules": [
+    ["senior system analyst", 4],
+    ["system analyst", 5],
+    ["senior programmer", 5],
+    ["senior maintenance engineer", 5],
+    ["assistant programmer", 9],
+    ["assistant maintenance engineer", 9],
+    ["maintenance engineer", 6],
+    ["programmer", 6],
+    ["assistant engineer", 9],
+    ["ict officer", 9],
+    ["sub-assistant engineer", 10],
+    ["stenographer", 13],
+    ["computer operator", 13],
+    ["data entry", 16],
+    ["control operator", 16],
+    ["typist", 16]
+  ],
+
+  "include_unknown_grade": true
+}

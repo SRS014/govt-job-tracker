@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Govt IT Jobs</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1b1f24; --muted:#5f6b7a; --line:#e3e6ea; --brand:#0b6e4f; --warn:#b54708; --danger:#b42318; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111418; --card:#1a1f25; --ink:#e8ebee; --muted:#9aa5b1; --line:#2a313a; --brand:#3fb68b; --warn:#f2a65a; --danger:#f97066; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:18px 16px 8px; max-width:760px; margin:auto; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .sub { color:var(--muted); font-size:13px; }
+  main { max-width:760px; margin:auto; padding:0 16px 40px; }
+  .tabs { display:flex; gap:6px; margin:12px 0; flex-wrap:wrap; }
+  .tabs button { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:6px 12px; border-radius:999px; cursor:pointer; font-size:13px; }
+  .tabs button.on { background:var(--brand); color:#fff; border-color:var(--brand); }
+  .job { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin-bottom:10px; }
+  .job.applied { opacity:.6; }
+  .top { display:flex; justify-content:space-between; gap:10px; }
+  .title { font-weight:600; font-size:16px; }
+  .org { color:var(--muted); font-size:13px; }
+  .left { font-weight:600; white-space:nowrap; font-size:13px; }
+  .left.soon { color:var(--danger); } .left.mid { color:var(--warn); }
+  .tags { margin:8px 0; display:flex; gap:6px; flex-wrap:wrap; font-size:12px; }
+  .tag { border:1px solid var(--line); border-radius:6px; padding:2px 7px; color:var(--muted); }
+  .tag.new { border-color:var(--brand); color:var(--brand); }
+  .actions { display:flex; gap:8px; flex-wrap:wrap; }
+  .actions a, .actions button { font-size:13px; padding:7px 12px; border-radius:8px; border:1px solid var(--line); background:transparent; color:var(--ink); text-decoration:none; cursor:pointer; }
+  .actions a.primary { background:var(--brand); border-color:var(--brand); color:#fff; }
+  details.kit { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:14px 0; }
+  details.kit summary { cursor:pointer; font-weight:600; }
+  .kit p { color:var(--muted); font-size:13px; margin:6px 0 10px; }
+  .row { display:flex; gap:6px; margin-bottom:6px; align-items:center; }
+  .row label { width:130px; font-size:13px; color:var(--muted); flex-shrink:0; }
+  .row input { flex:1; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--ink); min-width:0; }
+  .row button { padding:6px 10px; border:1px solid var(--line); border-radius:6px; background:transparent; color:var(--ink); cursor:pointer; font-size:12px; }
+  .empty { color:var(--muted); text-align:center; padding:30px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Govt IT Jobs — grade 13 and above</h1>
+  <div class="sub" id="updated">Loading…</div>
+</header>
+<main>
+  <div class="tabs" id="tabs">
+    <button data-f="open" class="on">To apply</button>
+    <button data-f="new">New</button>
+    <button data-f="applied">Applied</button>
+    <button data-f="all">All</button>
+  </div>
+  <div id="list"></div>
+
+  <details class="kit">
+    <summary>My application kit (copy in one tap)</summary>
+    <p>Saved only in this browser on this device — never uploaded. Fill once, then copy each value into the Teletalk form.</p>
+    <div id="kit"></div>
+  </details>
+</main>
+
+<script>
+const FIELDS = ["Full name (English)", "Full name (Bangla)", "Father's name", "Mother's name", "Date of birth",
+  "Mobile (Teletalk)", "Email", "Present address", "Permanent address", "Home district",
+  "SSC: board, year, GPA", "HSC: board, year, GPA", "B.Sc: university, year, CGPA", "Experience summary"];
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+};
+let jobs = [], filter = "open";
+const applied = () => store.get("applied", {});
+
+function daysLeft(j) {
+  if (j.deadline) {
+    const m = j.deadline.match(/(\d{4})-(\d{2})-(\d{2})\s+(\d{1,2}):(\d{2})\s*([AP]M)/);
+    if (m) {
+      let h = +m[4] % 12 + (m[6] === "PM" ? 12 : 0);
+      const end = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], h - 6, +m[5]));  // Dhaka = UTC+6
+      return Math.ceil((end - Date.now()) / 86400000);
+    }
+  }
+  return j.daysLeft ?? null;
+}
+
+function render() {
+  const a = applied(), today = new Date();
+  const isNew = j => j.firstSeen && (today - new Date(j.firstSeen)) / 86400000 <= 2;
+  let list = jobs.map(j => ({ ...j, left: daysLeft(j) })).filter(j => j.left === null || j.left >= 0);
+  if (filter === "open") list = list.filter(j => !a[j.id]);
+  if (filter === "new") list = list.filter(isNew);
+  if (filter === "applied") list = list.filter(j => a[j.id]);
+  list.sort((x, y) => (x.left ?? 999) - (y.left ?? 999));
+  const el = document.getElementById("list");
+  if (!list.length) { el.innerHTML = '<div class="empty">Nothing here right now.</div>'; return; }
+  el.innerHTML = list.map(j => `
+    <div class="job ${a[j.id] ? "applied" : ""}">
+      <div class="top">
+        <div><div class="title">${esc(j.title)}</div><div class="org">${esc(j.org)}</div></div>
+        <div class="left ${j.left !== null && j.left <= 3 ? "soon" : j.left !== null && j.left <= 7 ? "mid" : ""}">
+          ${j.left === null ? "" : j.left === 0 ? "Last day" : j.left + " days left"}</div>
+      </div>
+      <div class="tags">
+        <span class="tag">${j.grade ? "Grade " + j.grade + " (typical)" : "Grade: check circular"}</span>
+        ${j.deadline ? `<span class="tag">Closes ${esc(j.deadline)}</span>` : ""}
+        <span class="tag">${esc(j.id)}</span>
+        ${isNew(j) ? '<span class="tag new">New</span>' : ""}
+        ${a[j.id] ? `<span class="tag">Applied ${esc(a[j.id])}</span>` : ""}
+      </div>
+      <div class="actions">
+        ${j.apply ? `<a class="primary" href="${esc(j.apply)}" target="_blank" rel="noopener">Apply</a>` : ""}
+        <a href="${esc(j.details)}" target="_blank" rel="noopener">Circular</a>
+        <button onclick="toggleApplied('${esc(j.id)}')">${a[j.id] ? "Undo applied" : "Mark applied"}</button>
+      </div>
+    </div>`).join("");
+}
+
+function toggleApplied(id) {
+  const a = applied();
+  if (a[id]) delete a[id]; else a[id] = new Date().toISOString().slice(0, 10);
+  store.set("applied", a); render();
+}
+
+function esc(s) { return String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c])); }
+
+function renderKit() {
+  const kit = store.get("kit", {});
+  document.getElementById("kit").innerHTML = FIELDS.map((f, i) => `
+    <div class="row"><label for="k${i}">${f}</label>
+      <input id="k${i}" value="${esc(kit[f] || "")}" oninput="saveKit('${f.replace(/'/g, "\\'")}', this.value)">
+      <button onclick="copyVal('k${i}', this)">Copy</button></div>`).join("");
+}
+function saveKit(f, v) { const k = store.get("kit", {}); k[f] = v; store.set("kit", k); }
+function copyVal(id, btn) {
+  const v = document.getElementById(id).value;
+  navigator.clipboard.writeText(v).then(() => { btn.textContent = "Copied"; setTimeout(() => btn.textContent = "Copy", 1200); });
+}
+
+document.getElementById("tabs").addEventListener("click", e => {
+  if (!e.target.dataset.f) return;
+  filter = e.target.dataset.f;
+  [...e.currentTarget.children].forEach(b => b.classList.toggle("on", b === e.target));
+  render();
+});
+
+fetch("jobs.json?" + Date.now()).then(r => r.json()).then(d => {
+  jobs = d.jobs || [];
+  document.getElementById("updated").textContent = "Last checked: " + (d.updated || "never") + " · " + jobs.length + " matching posts";
+  render();
+}).catch(() => { document.getElementById("updated").textContent = "Couldn't load jobs.json"; });
+renderKit();
+</script>
+</body>
+</html>
