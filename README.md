@@ -5,6 +5,7 @@ Checks **Alljobs by Teletalk** every night at 9:30 PM (Dhaka time), finds IT gov
 - updates a **dashboard** (free GitHub Pages site) with deadline, grade and a one-tap **Apply** button
 - sends a **phone push** (free ntfy app) and an **email** (your Gmail) when a new post appears, and again when a deadline is 3 days and 1 day away
 - keeps an **application kit** in the dashboard: your standard details, each with a Copy button, so you fill the Teletalk forms quickly
+- includes a free public **Photo & Signature Maker** (`docs/photo.html`): anyone can make a 300×300 photo (under 100 KB) and a 300×80 signature (under 60 KB), or a custom size. It runs entirely in the visitor's browser — no photo is ever uploaded. Share `https://srs014.github.io/govt-job-tracker/photo.html` with anyone.
 
 Cost: **৳0**. No Claude subscription, no server. You only pay each job's official application fee through Teletalk.
 
