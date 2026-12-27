@@ -45,6 +45,8 @@ CARD_JS = """
   })
   .filter(Boolean)
 """
+NEXT_PAGE = "ul.pagination li.next a"
+MAX_PAGES = 15
 
 
 def grade_for(title: str):
@@ -75,9 +77,26 @@ async def scrape():
             url = f"{BASE}/jobs?keyword={urllib.parse.quote(kw)}&orgid=1"
             await page.goto(url, wait_until="networkidle", timeout=60000)
             await page.wait_for_timeout(2500)
-            for job in await page.evaluate(CARD_JS):
-                if wanted(job):
-                    found[job["id"]] = job
+            # Results come 20 to a page; the pager is buttons (no URL), so click "next".
+            for page_no in range(1, MAX_PAGES + 1):
+                cards = await page.evaluate(CARD_JS)
+                for job in cards:
+                    if wanted(job):
+                        found[job["id"]] = job
+                nxt = page.locator(NEXT_PAGE)
+                if not cards or await nxt.count() == 0 or await nxt.first.get_attribute("aria-disabled") == "true":
+                    break
+                first = cards[0]["id"]
+                await nxt.first.click()
+                for _ in range(60):  # wait up to 15 s for the next page's cards
+                    await page.wait_for_timeout(250)
+                    now = await page.evaluate(CARD_JS)
+                    if now and now[0]["id"] != first:
+                        break
+                else:
+                    print(f"'{kw}': page {page_no + 1} did not load, stopping here")
+                    break
+            print(f"'{kw}': read {page_no} page(s), {len(found)} matching so far")
         for job in found.values():
             job["grade"] = grade_for(job["title"])
             job["deadline"] = None
