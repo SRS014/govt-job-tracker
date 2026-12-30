@@ -1,112 +1,13 @@
 {
-  "updated": "2026-12-30T04:07+06:00",
+  "updated": "2026-12-31T03:44+06:00",
   "jobs": [
-    {
-      "id": "GJOB15820",
-      "title": "Steno-Typist cum Computer Operator",
-      "org": "CSJASHORE",
-      "apply": "http://csjashore.teletalk.com.bd/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15820",
-      "daysLeft": 2,
-      "grade": 13,
-      "deadline": "2026-12-31 11:00 AM",
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "GJOB15819",
-      "title": "Computer Operator",
-      "org": "CSJASHORE",
-      "apply": "http://csjashore.teletalk.com.bd/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15819",
-      "daysLeft": 2,
-      "grade": 13,
-      "deadline": "2026-12-31 11:00 AM",
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "GJOB15787",
-      "title": "Steno-Typist Cum-Computer Operator",
-      "org": "BBS",
-      "apply": "https://bbs.teletalk.com.bd/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15787",
-      "daysLeft": 2,
-      "grade": 13,
-      "deadline": "2026-12-31 11:00 AM",
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "GJOB15784",
-      "title": "Computer Operator",
-      "org": "BBS",
-      "apply": "https://bbs.teletalk.com.bd/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15784",
-      "daysLeft": 2,
-      "grade": 13,
-      "deadline": "2026-12-31 11:00 AM",
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "GJOB15678",
-      "title": "Stenographer-cum-Computer Operator",
-      "org": "HED",
-      "apply": "https://hed.teletalk.com.bd/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/729?jobId=15678",
-      "daysLeft": 2,
-      "grade": 13,
-      "deadline": "2026-12-31 10:00 AM",
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "GJOB15677",
-      "title": "Computer Operator",
-      "org": "HED",
-      "apply": "https://hed.teletalk.com.bd/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/729?jobId=15677",
-      "daysLeft": 2,
-      "grade": 13,
-      "deadline": "2026-12-31 10:00 AM",
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "GJOB15674",
-      "title": "Computer Operator Cum Lab Assistant",
-      "org": "DME",
-      "apply": "https://dme.teletalk.com.bd/dme_2026/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/1034?jobId=15674",
-      "daysLeft": 2,
-      "grade": 13,
-      "deadline": "2026-12-31 11:00 AM",
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "GJOB15651",
-      "title": "Stenotypist-Cum-Computer Operator",
-      "org": "ACC",
-      "apply": "https://acc.teletalk.com.bd/acc_2026/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15651",
-      "daysLeft": 2,
-      "grade": 13,
-      "deadline": "2026-12-31 11:00 AM",
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "GJOB15650",
-      "title": "Stenographer-Cum-Computer Operator",
-      "org": "ACC",
-      "apply": "https://acc.teletalk.com.bd/acc_2026/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15650",
-      "daysLeft": 2,
-      "grade": 13,
-      "deadline": "2026-12-31 11:00 AM",
-      "firstSeen": "2026-12-28"
-    },
     {
       "id": "GJOB15696",
       "title": "Computer Operator",
       "org": "DCSHARIATPUR",
       "apply": "https://dcshariatpur.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/1044?jobId=15696",
-      "daysLeft": 6,
+      "daysLeft": 5,
       "grade": 13,
       "deadline": "2027-01-04 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -117,7 +18,7 @@
       "org": "GSB",
       "apply": "https://gsb.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15800",
-      "daysLeft": 8,
+      "daysLeft": 7,
       "grade": 13,
       "deadline": "2027-01-06 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -128,7 +29,7 @@
       "org": "DCKUSHTIA",
       "apply": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/339?jobId=15703",
-      "daysLeft": 12,
+      "daysLeft": 11,
       "grade": 13,
       "deadline": "2027-01-10 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -139,7 +40,7 @@
       "org": "BRRI",
       "apply": "http://brri.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/564?jobId=15763",
-      "daysLeft": 13,
+      "daysLeft": 12,
       "grade": 13,
       "deadline": "2027-01-11 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -150,7 +51,7 @@
       "org": "RNPL",
       "apply": "https://rnpl.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/628?jobId=15695",
-      "daysLeft": 15,
+      "daysLeft": 14,
       "grade": null,
       "deadline": "2027-01-13 11:15 AM",
       "firstSeen": "2026-12-28"
@@ -161,7 +62,7 @@
       "org": "RNPL",
       "apply": "https://rnpl.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/628?jobId=15691",
-      "daysLeft": 15,
+      "daysLeft": 14,
       "grade": 9,
       "deadline": "2027-01-13 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -172,7 +73,7 @@
       "org": "DCSYLHET",
       "apply": "https://dcsylhet.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/728?jobId=15866",
-      "daysLeft": 15,
+      "daysLeft": 14,
       "grade": 13,
       "deadline": "2027-01-13 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -183,7 +84,7 @@
       "org": "BITAC",
       "apply": "https://bitac.teletalk.com.bd/bitac2026/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/746?jobId=15711",
-      "daysLeft": 16,
+      "daysLeft": 15,
       "grade": 9,
       "deadline": "2027-01-14 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -194,7 +95,7 @@
       "org": "CCFFD",
       "apply": "https://ccffd.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/1195?jobId=15869",
-      "daysLeft": 16,
+      "daysLeft": 15,
       "grade": 13,
       "deadline": "2027-01-14 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -205,7 +106,7 @@
       "org": "ERLB",
       "apply": "https://erlb.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/582?jobId=15747",
-      "daysLeft": 16,
+      "daysLeft": 15,
       "grade": null,
       "deadline": "2027-01-14 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -216,7 +117,7 @@
       "org": "BITAC",
       "apply": "https://bitac.teletalk.com.bd/bitac2026/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/746?jobId=15717",
-      "daysLeft": 16,
+      "daysLeft": 15,
       "grade": 13,
       "deadline": "2027-01-14 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -227,7 +128,7 @@
       "org": "DCNOAKHALI",
       "apply": "http://dcnoakhali.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/610?jobId=15687",
-      "daysLeft": 16,
+      "daysLeft": 15,
       "grade": 13,
       "deadline": "2027-01-14 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -238,7 +139,7 @@
       "org": "SPMANIKGONJ",
       "apply": "https://spmanikganj.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/1192?jobId=15779",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "grade": 13,
       "deadline": "2027-01-16 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -249,7 +150,7 @@
       "org": "CIID",
       "apply": "https://ciid.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15837",
-      "daysLeft": 21,
+      "daysLeft": 20,
       "grade": 13,
       "deadline": "2027-01-19 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -260,7 +161,7 @@
       "org": "CIID",
       "apply": "https://ciid.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15834",
-      "daysLeft": 21,
+      "daysLeft": 20,
       "grade": 13,
       "deadline": "2027-01-19 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -271,7 +172,7 @@
       "org": "CIID",
       "apply": "https://ciid.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15833",
-      "daysLeft": 21,
+      "daysLeft": 20,
       "grade": 13,
       "deadline": "2027-01-19 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -282,7 +183,7 @@
       "org": "DJMU",
       "apply": "https://djmu.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/1193?jobId=15843",
-      "daysLeft": 22,
+      "daysLeft": 21,
       "grade": 13,
       "deadline": "2027-01-20 11:00 AM",
       "firstSeen": "2026-12-28"
@@ -293,53 +194,108 @@
       "org": "MBCMLP",
       "apply": "https://mbcmlp.teletalk.com.bd/",
       "details": "https://alljobs.teletalk.com.bd/jobs/government/772?jobId=15880",
-      "daysLeft": 29,
+      "daysLeft": 28,
       "grade": 13,
       "deadline": "2027-01-27 11:00 AM",
       "firstSeen": "2026-12-28"
     },
     {
-      "id": "GJOB15668",
+      "id": "GJOB15820",
+      "title": "Steno-Typist cum Computer Operator",
+      "org": "CSJASHORE",
+      "apply": "http://csjashore.teletalk.com.bd/",
+      "details": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15820",
+      "daysLeft": null,
+      "grade": 13,
+      "deadline": "2026-12-31 11:00 AM",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "GJOB15819",
+      "title": "Computer Operator",
+      "org": "CSJASHORE",
+      "apply": "http://csjashore.teletalk.com.bd/",
+      "details": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15819",
+      "daysLeft": null,
+      "grade": 13,
+      "deadline": "2026-12-31 11:00 AM",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "GJOB15787",
+      "title": "Steno-Typist Cum-Computer Operator",
+      "org": "BBS",
+      "apply": "https://bbs.teletalk.com.bd/",
+      "details": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15787",
+      "daysLeft": null,
+      "grade": 13,
+      "deadline": "2026-12-31 11:00 AM",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "GJOB15784",
+      "title": "Computer Operator",
+      "org": "BBS",
+      "apply": "https://bbs.teletalk.com.bd/",
+      "details": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15784",
+      "daysLeft": null,
+      "grade": 13,
+      "deadline": "2026-12-31 11:00 AM",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "GJOB15678",
+      "title": "Stenographer-cum-Computer Operator",
+      "org": "HED",
+      "apply": "https://hed.teletalk.com.bd/",
+      "details": "https://alljobs.teletalk.com.bd/jobs/government/729?jobId=15678",
+      "daysLeft": null,
+      "grade": 13,
+      "deadline": "2026-12-31 10:00 AM",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "GJOB15677",
+      "title": "Computer Operator",
+      "org": "HED",
+      "apply": "https://hed.teletalk.com.bd/",
+      "details": "https://alljobs.teletalk.com.bd/jobs/government/729?jobId=15677",
+      "daysLeft": null,
+      "grade": 13,
+      "deadline": "2026-12-31 10:00 AM",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "GJOB15674",
+      "title": "Computer Operator Cum Lab Assistant",
+      "org": "DME",
+      "apply": "https://dme.teletalk.com.bd/dme_2026/",
+      "details": "https://alljobs.teletalk.com.bd/jobs/government/1034?jobId=15674",
+      "daysLeft": null,
+      "grade": 13,
+      "deadline": "2026-12-31 11:00 AM",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "GJOB15651",
       "title": "Stenotypist-Cum-Computer Operator",
-      "org": "TAX8",
-      "apply": "https://tax8.teletalk.com.bd/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/414?jobId=15668",
+      "org": "ACC",
+      "apply": "https://acc.teletalk.com.bd/acc_2026/",
+      "details": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15651",
       "daysLeft": null,
       "grade": 13,
-      "deadline": "2026-12-30 11:00 AM",
+      "deadline": "2026-12-31 11:00 AM",
       "firstSeen": "2026-12-28"
     },
     {
-      "id": "GJOB15433",
-      "title": "Satmudrakkharik-cum-Computer Operator (Stenotypist) (Tangail Dvn)",
-      "org": "PMGCC",
-      "apply": "https://pmgcc.teletalk.com.bd/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15433",
+      "id": "GJOB15650",
+      "title": "Stenographer-Cum-Computer Operator",
+      "org": "ACC",
+      "apply": "https://acc.teletalk.com.bd/acc_2026/",
+      "details": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15650",
       "daysLeft": null,
       "grade": 13,
-      "deadline": "2026-12-30 11:00 AM",
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "GJOB15432",
-      "title": "Satmudrakkharik-cum-Computer Operator (Stenotypist) (Mymensingh Dvn)",
-      "org": "PMGCC",
-      "apply": "https://pmgcc.teletalk.com.bd/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15432",
-      "daysLeft": null,
-      "grade": 13,
-      "deadline": "2026-12-30 11:00 AM",
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "GJOB15431",
-      "title": "Satmudrakkharik-cum-Computer Operator (Stenotypist) (Circle Office)",
-      "org": "PMGCC",
-      "apply": "https://pmgcc.teletalk.com.bd/",
-      "details": "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15431",
-      "daysLeft": null,
-      "grade": 13,
-      "deadline": "2026-12-30 11:00 AM",
+      "deadline": "2026-12-31 11:00 AM",
       "firstSeen": "2026-12-28"
     }
   ]
